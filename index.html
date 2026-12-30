@@ -25,6 +25,8 @@ a{color:inherit}
 .btn:hover{transform:translateY(-1px)}
 .btn.pri{background:#F5F7FA;color:#0B0D12;border-color:#F5F7FA}
 .btn.gold{background:#C9A86A;color:#0B0D12;border-color:#C9A86A}
+#whyHeroBtn{min-height:48px;padding:14px 26px;font-size:16px;box-shadow:0 8px 24px rgba(0,0,0,.28)}
+@media (max-width:700px){.hero .btns{flex-direction:column;align-items:center;gap:12px;margin-top:26px}#whyHeroBtn{width:min(100%,340px);min-height:50px}}
 .btn.ghost{background:rgba(11,13,18,.35);color:#F5F7FA}
 @media (max-width:700px){.hero .shade{background:radial-gradient(ellipse at center,rgba(7,9,14,.62) 0%,rgba(7,9,14,.40) 40%,rgba(7,9,14,.12) 75%,rgba(7,9,14,0) 100%)}}
 .scrollhint{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#C9A86A;font-size:12px;letter-spacing:.18em;text-transform:uppercase;pointer-events:none}
@@ -392,7 +394,8 @@ footer a{color:#6B4E1E}
     <h1>I solve problems for a living and tinker with AI builds on the side.</h1>
     <p class="role">I like to understand how systems and the world work, from first principles.</p>
     <div class="btns">
-      <button class="btn gold" id="exploreBtn" type="button">Explore</button>
+      <button class="btn gold" type="button" data-tab="early" id="whyHeroBtn">See why I fit early-stage investing</button>
+      <button class="btn ghost" id="exploreBtn" type="button">Explore</button>
     </div>
   </div>
 </div>
@@ -650,7 +653,7 @@ footer a{color:#6B4E1E}
     claim:"I did a software development internship at Songdew from August to December 2020.",
     figs:[["4 months","writing code inside a software team during COVID"]],
     pts:[],groups:[{h:"Software development",figs:true}]},
-   {when:"2022 to 2023",short:"ZS Associates",img:"img/stop-zs.webp",name:"ZS Associates",role:"Associate, Advanced Quantitative Methods",
+   {when:"2022 to 2023",short:"ZS Associates",img:"img/stop-zs.webp",credit:"Photo: <a href='https://commons.wikimedia.org/wiki/File:Cubbon_Park_Peaceful.jpg' target='_blank' rel='noopener'>Deepak2017ind</a>, <a href='https://creativecommons.org/licenses/by-sa/4.0/' target='_blank' rel='noopener'>CC BY-SA 4.0</a>, cropped",name:"ZS Associates",role:"Associate, Advanced Quantitative Methods",
     claim:"I ranked in the top 1% and was fast-tracked to acting Associate Consultant. I was one of six interns to receive a pre-placement offer.",
     figs:[], pts:[],groups:[{h:"Growth strategy",prjs:[{t:"Drug repositioning",pts:["Recommended a repositioning strategy that raised a $717M drug's quarter-on-quarter revenue growth from about 3% to 12%."]},{t:"Go-to-market",pts:["Shaped the go-to-market strategy and identified a $40M+ opportunity across the US, UK, France and Japan."]}]},{h:"Market sizing",prjs:[{t:"Opportunity assessments",pts:["Recommended the go-to-market strategy for a $950M pipeline drug.","Sized the market for an osteoarthritis pipeline drug and an Alzheimer's diagnostic."]}]}]},
    {when:"2023 to 2025",short:"IIM Ahmedabad",img:"img/stop-iima.webp",name:"IIM Ahmedabad",role:"MBA, Recruitment Secretary",
