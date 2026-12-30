@@ -259,7 +259,8 @@ footer a{color:#6B4E1E}
 .lens h3{font-size:18px;margin-bottom:6px}
 .lens p{font-size:15px;color:#2C3646}
 .more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
-@media (min-width:821px){.lens.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:821px){.lens.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.lens.three{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (min-width:821px) and (max-width:1100px){.lens.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:820px){.lens,.more{grid-template-columns:1fr}}
 
@@ -385,8 +386,8 @@ footer a{color:#6B4E1E}
   <div class="shade"></div>
   <div class="copy">
     <div class="eyebrow">Pratyush Adhikary</div>
-    <h1>I solve problems for a living and tinker with AI builds on the side.</h1>
-    <p class="role">I like to understand how systems and the world work, from first principles.</p>
+    <h1>I solve problems at McKinsey and build AI systems on the side.</h1>
+    <p class="role">I work from first principles to understand how markets and systems behave.</p><p class="role">MBA, IIM Ahmedabad. BTech, VIT Vellore.</p>
     <div class="btns">
       <button class="btn gold" id="exploreBtn" type="button">Explore</button>
     </div>
@@ -399,39 +400,28 @@ footer a{color:#6B4E1E}
   <div class="in">
     <a class="nm" href="#hero">Pratyush Adhikary</a>
     <div class="tabs" role="tablist">
-      <a href="#about" data-s="about">About</a>
+      <a href="#hero" data-s="hero">Home</a>
       <a href="#personal" data-s="personal">Personal AI</a>
       <a href="#writing" data-s="writing">Writing</a>
       <span class="sep"></span>
       <button type="button" data-tab="early" data-s="why">Why Early Stage</button>
       <button type="button" data-tab="ls" data-s="why">Why Lightspeed</button>
+      <a href="#experience" data-s="experience">Experience</a>
     </div>
   </div>
 </nav>
 
 <main>
-  <section id="about">
-    <div class="k">About</div>
-    <h2>Perennially curious. I solve problems at McKinsey, hold an MBA from IIM Ahmedabad and a BTech from VIT Vellore, and love reading, writing and building AI systems on the side.</h2>
-    <div class="card snake-card" id="work" style="margin-top:22px">
-      <div class="snake-h"><span>Career path</span></div>
-      <p class="taphint"><span class="tapdot" aria-hidden="true"></span>Tap a stop to see what I did</p>
-      <div class="snake" id="snake"></div>
-      <ol class="snake-m" id="snakeM"></ol>
-      <div class="ndet" id="ndet" aria-live="polite"></div>
-    </div>
-  </section>
-
   <div class="scue" aria-hidden="true"><span></span></div>
 <section id="personal">
     <div class="k">Personal AI projects</div>
-    <h2>I have my own office, run fully by 22 AI agents.</h2>
+    <h2>22 AI agents run my personal office.</h2>
     <h3 class="pah">What the office does</h3>
-    <p class="office">The agents work in six groups: careers, daily intelligence and newsroom, content and writing, travel and entertainment, personal ops, and work agents on Claude.</p>
+    <p class="office">The agents work in six groups: careers, daily intelligence, content, travel and entertainment, personal ops, and work.</p>
     <div class="org" aria-label="How the personal agents are organised">
-          <div class="top"><div class="me">Pratyush sets direction and approves</div></div>
+          <div class="top"><div class="me">I set direction and make the final calls</div></div>
           <div class="vline"></div>
-          <div class="gate">One approval gate before any send, post, booking or deletion</div>
+          <div class="gate">Nothing is sent, posted, booked or deleted without my approval</div>
           <div class="vline"></div>
           <div class="top"><div class="mgr">One manager agent routes every job<span>1 agent</span></div></div>
           <div class="vline"></div>
@@ -446,25 +436,25 @@ footer a{color:#6B4E1E}
           </div>
         </div>
     <div class="cstrip" aria-label="Carousel from my LinkedIn post on how I run my bots"><button type="button" class="cs" data-full="img/agent-carousel-1.webp" data-alt="Carousel slide 1: one manager, one rulebook, five groups, and an approval gate before anything goes out"><img src="img/agent-carousel-1-1x.webp" srcset="img/agent-carousel-1-1x.webp 900w, img/agent-carousel-1.webp 1800w" sizes="(max-width:820px) 78vw, 420px" alt="Carousel slide 1: one manager, one rulebook, five groups, and an approval gate before anything goes out" width="1800" height="1800" loading="lazy" decoding="async"></button><button type="button" class="cs" data-full="img/agent-carousel-2.webp" data-alt="Carousel slide 2: inbound recruiter messages triaged and drafted for approval, and inbox alerts for bills"><img src="img/agent-carousel-2-1x.webp" srcset="img/agent-carousel-2-1x.webp 900w, img/agent-carousel-2.webp 1800w" sizes="(max-width:820px) 78vw, 420px" alt="Carousel slide 2: inbound recruiter messages triaged and drafted for approval, and inbox alerts for bills" width="1800" height="1800" loading="lazy" decoding="async"></button><button type="button" class="cs" data-full="img/agent-carousel-3.webp" data-alt="Carousel slide 3: a sample issue of The Daily Ledger"><img src="img/agent-carousel-3-1x.webp" srcset="img/agent-carousel-3-1x.webp 900w, img/agent-carousel-3.webp 1800w" sizes="(max-width:820px) 78vw, 420px" alt="Carousel slide 3: a sample issue of The Daily Ledger" width="1800" height="1800" loading="lazy" decoding="async"></button><button type="button" class="cs" data-full="img/agent-carousel-4.webp" data-alt="Carousel slide 4: a sample travel plan comparing cash and points, waiting for approval"><img src="img/agent-carousel-4-1x.webp" srcset="img/agent-carousel-4-1x.webp 900w, img/agent-carousel-4.webp 1800w" sizes="(max-width:820px) 78vw, 420px" alt="Carousel slide 4: a sample travel plan comparing cash and points, waiting for approval" width="1800" height="1800" loading="lazy" decoding="async"></button></div>
-    <p class="cnote">Swipe through the carousel from my November LinkedIn post, when the office had five groups. It has since grown to six groups. Tap a slide to enlarge it.</p>
+    <p class="cnote">My November LinkedIn post shows the office. It has since grown from five groups to six. Tap a slide to enlarge it.</p>
     <div class="links"><a href="https://www.linkedin.com/posts/pratyush-adhikary_agentified-life-activity-7522605131528577024-5yrI" target="_blank" rel="noopener">Read the LinkedIn post</a></div>
 
     <h3 class="pah">How it is built</h3>
-    <p class="office">One manager agent is my only point of contact and routes every job, and all the agents work from one shared rulebook.</p>
-    <p class="office">Anything that goes out under my name, or gets deleted, waits for my OK, and once a day I get one batch of the decisions that need my approval.</p>
+    <p class="office">All agents check one shared rulebook before asking me anything.</p>
+    <p class="office">Decisions that need my approval reach me together, once a day.</p>
     <div class="card mcp">
       <div class="mcp-img"><img src="img/shared-memory.webp" srcset="img/shared-memory-1x.webp 512w, img/shared-memory.webp 1024w" sizes="(max-width:820px) calc(100vw - 80px), 380px" alt="Illustration of Claude, Grok, Muse and ChatGPT connected to one shared memory" width="1024" height="1024" loading="lazy" decoding="async"></div>
       <div class="mcp-txt">
         <h3>One memory that my AIs share</h3>
-        <p>I built one MCP server that gives Claude, Grok, Muse and ChatGPT the same memory, so they all read and write the same notes, tasks, files and facts.</p>
-        <p>Now I can pick whichever model suits the job, and one agent can finish work that another started.</p>
+        <p>I built an MCP server that gives Claude, Grok, Muse and ChatGPT the same notes, tasks, files and facts.</p>
+        <p>I can pick the best model for each job, and one agent can finish what another started.</p>
         <div class="links"><a href="https://www.linkedin.com/feed/update/urn:li:share:7543736044811153409/" target="_blank" rel="noopener">Read the LinkedIn post</a></div>
       </div>
     </div>
 
     <h3 class="pah">The proof</h3>
     <div class="card" style="margin-top:22px">
-      <p>Since 18 Oct 2026, the agents have put out 35 editions of my markets brief.</p>
+      <p>The agents have put out 35 editions of my markets brief since 18 October 2026.</p>
       <div class="ledgers "><button type="button" class="lg lg1" data-full="img/ledger-morning-full.webp" data-alt="First page of The Daily Ledger, Monday 28 Dec 2026"><span class="lg-img"><img src="img/ledger-morning.webp" alt="First page of The Daily Ledger, Monday 28 Dec 2026" loading="lazy"></span><span class="lg-cap"><b>Morning Ledger</b><span>28 Dec 2026</span></span></button><button type="button" class="lg lg2" data-full="img/ledger-evening-full.webp" data-alt="First page of The Evening Ledger, Saturday 28 Nov 2026"><span class="lg-img"><img src="img/ledger-evening.webp" alt="First page of The Evening Ledger, Saturday 28 Nov 2026" loading="lazy"></span><span class="lg-cap"><b>Evening Ledger</b><span>28 Nov 2026</span></span></button><button type="button" class="lg lg3" data-full="img/ledger-morning-2-full.webp" data-alt="First page of The Daily Ledger, Saturday 26 Dec 2026"><span class="lg-img"><img src="img/ledger-morning-2.webp" alt="First page of The Daily Ledger, Saturday 26 Dec 2026" loading="lazy"></span><span class="lg-cap"><b>Morning Ledger</b><span>26 Dec 2026</span></span></button></div>
     </div>
     <div class="pademo">
@@ -479,12 +469,12 @@ footer a{color:#6B4E1E}
   <div class="scue" aria-hidden="true"><span></span></div>
 <section id="writing">
     <div class="k">Writing and reading</div>
-    <h2>I write on Substack and LinkedIn to understand how the world works.</h2>
-    <div class="lens four">
-      <div class="fc"><span class="lens-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><h3>Curiosity</h3><p>One news story can pull me into primary data and history until the mechanism clicks.</p></div>
-      <div class="fc"><span class="lens-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 7h14"/><path d="m5 7-3 6h6zM19 7l-3 6h6z"/></svg></span><h3>First principles</h3><p>I break a business or policy down to its incentives, constraints and economics.</p></div>
-      <div class="fc"><span class="lens-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16"/><path d="M7 16V9M12 16V5M17 16v-4"/></svg></span><h3>Qualitative first, backed by data</h3><p>What is happening on the ground comes first, and then I test that view with the numbers.</p></div>
-      <div class="fc"><span class="lens-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 6h7M7.3 8.2l3.4 7.6M16.7 8.2l-3.4 7.6"/></svg></span><h3>Systems</h3><p>I look for the feedback loop that holds a market in place, and the force that could break it.</p></div>
+    <h2>I write to understand how the world works.</h2>
+    <p class="office">A single news story often sends me into primary data and history until the mechanism is clear.</p>
+    <div class="lens three">
+      <div class="fc"><span class="lens-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 7h14"/><path d="m5 7-3 6h6zM19 7l-3 6h6z"/></svg></span><h3>First principles</h3><p>I break a business or policy into incentives, constraints and economics.</p></div>
+      <div class="fc"><span class="lens-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16"/><path d="M7 16V9M12 16V5M17 16v-4"/></svg></span><h3>Ground reality, then data</h3><p>I start with what is happening on the ground, then test it with numbers.</p></div>
+      <div class="fc"><span class="lens-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 6h7M7.3 8.2l3.4 7.6M16.7 8.2l-3.4 7.6"/></svg></span><h3>Feedback loops</h3><p>I look for what holds a market in place and what could break it.</p></div>
     </div>
 
     <div class="wblock">
@@ -494,12 +484,12 @@ footer a{color:#6B4E1E}
           <a class="mini" href="https://pratyushadhikary.substack.com/p/the-insect-economy-natural-selection" target="_blank" rel="noopener">
             <span class="th"><img src="img/thumb-insect.webp" alt="Screenshot of The Insect Economy on Substack" loading="lazy" width="1000" height="1010"></span>
             <span class="mt"><span class="m">Substack and LinkedIn, April 2026</span><b>The Insect Economy: Natural Selection Gone Wrong</b>
-            <p>Real floor wages went from about ₹305 a day in FY2003 to about ₹330 a day in FY2023.</p><span class="go">Read on Substack</span></span>
+            <p>Real floor wages barely moved in 20 years, from about ₹305 a day in FY2003 to about ₹330 in FY2023.</p><span class="go">Read on Substack</span></span>
           </a>
           <a class="mini" href="https://pratyushadhikary.substack.com/p/bad-equilibrium-why-kamra-and-kangana" target="_blank" rel="noopener">
             <span class="th"><img src="img/thumb-bad-eq.webp" alt="Screenshot of Bad Equilibrium on Substack" loading="lazy" width="760" height="720"></span>
             <span class="mt"><span class="m">Substack, April 2025</span><b>Bad Equilibrium: Why Kamra and Kangana Are Better Off Cooperating</b>
-            <p>A game-theory look at why India's free-speech debate stays stuck.</p><span class="go">Read on Substack</span></span>
+            <p>A game-theory view of why India's free-speech debate stays stuck.</p><span class="go">Read on Substack</span></span>
           </a>
         </div>
         <div class="pc-col">
@@ -517,15 +507,15 @@ footer a{color:#6B4E1E}
           <a class="mini" href="https://www.linkedin.com/in/pratyush-adhikary" target="_blank" rel="noopener">
             <span class="th"><img src="img/thumb-rbi.webp" alt="Title card for the LinkedIn post on the RBI cap on PE-owned NBFCs" loading="lazy" width="800" height="500"></span>
             <span class="mt"><span class="m">LinkedIn, November 2026</span><b>The RBI cap on PE-owned NBFCs</b>
-            <p>Why a one-NBFC rule means lower control, weaker exits and higher hurdle rates for PE.</p><span class="go">LinkedIn</span></span>
+            <p>Why a one-NBFC rule means less control, weaker exits and higher hurdle rates.</p><span class="go">LinkedIn</span></span>
           </a>
         </div>
       </div>
     </div>
 
     <div class="wblock">
-      <h3 class="wh">My reading spans macro, geopolitics, debt, platforms and AI.</h3>
-      <p class="wsub">I read 14 non-fiction books in 2026 and am now reading Prisoners of Geography by Tim Marshall.</p>
+      <h3 class="wh">I read 14 non-fiction books in 2026, spanning macro, geopolitics, debt, platforms and AI.</h3>
+      <p class="wsub">I am now reading Prisoners of Geography by Tim Marshall.</p>
       <div class="strip" tabindex="0" aria-label="LinkedIn carousel slides, scroll sideways">
         <img src="img/books-carousel-1.webp" alt="LinkedIn carousel slide 1 of 7, 14 books I read in 2026" loading="lazy" width="900" height="1126">
         <img src="img/books-carousel-2.webp" alt="LinkedIn carousel slide 2 of 7, 14 books I read in 2026" loading="lazy" width="900" height="1126">
@@ -572,36 +562,50 @@ footer a{color:#6B4E1E}
     </div>
 
     <div class="pane on" id="pane-early" role="tabpanel">
-      <div class="k" style="margin-top:18px">Why Early Stage</div>
-      <h2>Four reasons my way of working fits early-stage investing.</h2>
-            <div class="vcards four" tabindex="0" aria-label="Four reasons">
-        <div class="vc"><div class="n"><b>01</b><span>of 04</span></div><span class="vc-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5z"/></svg></span><h3>Curious, and drawn to next-generation ideas</h3><p>I'm drawn to ideas that question how an industry has always worked. Across my client work in pharma, financial services, energy and tech, I keep asking who will build what the incumbents are too slow to see.</p></div>
-        <div class="vc"><div class="n"><b>02</b><span>of 04</span></div><span class="vc-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="2.5"/></svg></span><h3>Big-picture strategy paired with execution rigour</h3><p>My starting point is how a market is structured and what incentives hold it in place, and then go straight into pricing and unit economics. For me a strategy only counts if it holds up against distribution and what actually works on the ground.</p></div>
-        <div class="vc"><div class="n"><b>03</b><span>of 04</span></div><span class="vc-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><h3>Builder mindset</h3><p>I learn new technology by building with it, so I've seen these tools from the inside. On my first McKinsey project, I drove growth, monetisation and partnerships for the app of a leading Indian pharma company's digital health arm. That gives me a feel for where a new product creates lasting value, and for how quickly technical founders ship.</p></div>
-        <div class="vc"><div class="n"><b>04</b><span>of 04</span></div><span class="vc-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.5 3-6 6.5-6s6.5 2.5 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.5c3 .3 5.5 2.5 5.5 5.5"/></svg></span><h3>Diligence rigour and a compounding network</h3><p>My commercial and M&amp;A diligence work at McKinsey trained me to test a claim before I trust it. As Recruitment Secretary at IIM Ahmedabad, my work was cold outreach, and that is how my team brought in over 50 new firms and partnerships, while I got to know early- and emerging-stage founders. For sourcing, I would start with people I already know, like the founders at VIT-TBI, my VIT engineering batch, my IIM Ahmedabad batchmates and my colleagues at McKinsey.</p><ul class='vfund'><li>I've helped two startups raise funding: a leading Indian space tech firm, which landed a $4M investment after I connected it with growth equity and venture funds, and a consumer food startup.</li></ul></div>
+      <div class="k" style="margin-top:18px">Why my way of working fits early-stage investing</div>
+      <h2>Three parts of my way of working fit early-stage investing.</h2>
+      <div class="vcards three" tabindex="0" aria-label="Three parts of my way of working">
+        <div class="vc"><div class="n"><b>01</b><span>of 03</span></div><span class="vc-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5z"/></svg></span><h3>Spotting ideas</h3><p>I look for what incumbents miss. Across pharma, financial services, energy and tech, I ask who will build what incumbents are too slow to see.</p><p>I learn technology by building with it. That gives me a feel for where a product creates lasting value and how quickly technical founders ship.</p></div>
+        <div class="vc"><div class="n"><b>02</b><span>of 03</span></div><span class="vc-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="2.5"/></svg></span><h3>Research</h3><p><b>Qualitative first, backed by data.</b> I find out what is happening on the ground, then check it against the numbers. For Albatross Energetics, I surveyed consumers on how much extra they would pay to have food delivered warm.</p><p><b>Market first, then unit economics.</b> I look at how a market is structured and what incentives hold it in place, then at pricing and unit economics.</p><p><b>Diligence experience.</b> I have worked this way on commercial and M&amp;A diligence at McKinsey and Kearney.</p></div>
+        <div class="vc"><div class="n"><b>03</b><span>of 03</span></div><span class="vc-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.5 3-6 6.5-6s6.5 2.5 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.5c3 .3 5.5 2.5 5.5 5.5"/></svg></span><h3>Working with founders</h3><p>I bring a founder network across VIT-TBI, VIT, IIM Ahmedabad and McKinsey.</p><p>I have helped two startups raise funding. One is a consumer food startup. The other is a leading Indian space tech firm, which raised $4M after I introduced it to investors.</p></div>
       </div>
       <div class="fw">
         <div class="grp">Why early stage</div>
         <div class="fc"><h3>I want to back founders while the big decisions are still open.</h3>
-          <p>At seed and Series A, there is little clean data, so an investor has to understand the founder, the customer's problem and the market structure. That is the question I would like to spend my career on.</p>
-          <p>The earliest calls on the market, the product, the pricing and the team shape a company most, and an early partner can help a founder think them through. After years of advising large incumbents, I want to back the founders who are building what comes next.</p></div>
-        <div class="grp">Why VC now</div>
-        <div class="fc"><h3>Indian startups are now building from India for the world.</h3>
-          <p>Indian startups began by bringing trends from the US to India, then moved on to building for India, and now they are building from India for the world. The last wave won mostly on population scale and first-time digital adoption. I think the next wave of ₹1,000 crore companies will come from better products, deeper innovation and sharper execution, and building that way takes years of iteration, so these founders need patient capital that stays with them.</p>
-          <p>This is a good time for it, because India's digital, payments and distribution rails are now mature, and applied AI has brought down the cost to build, sell and serve customers. So small, high-conviction teams can now build domestic category leaders and global technology companies from day one.</p>
-          <p>I see this in the people around me. A classmate from VIT engineering is building Inside FPV, and at IIM Ahmedabad my batchmates are building Gimi Michi and Preparoo. Gimi Michi reached about ₹1.7 to 1.8 Cr in monthly revenue 19 months after launch.</p></div>
+          <p><b>High judgment per unit of data.</b> A seed or Series A company rarely has much data, so an investor has to know the founder, the customer and the market well. I want to do that work full time.</p>
+          <p><b>Early calls shape a company most.</b> A good early partner helps founders think through market, product, pricing and team. After years of advising large incumbents, I want to back the people building what comes next.</p></div>
+        <div class="grp">Why India</div>
+        <div class="fc"><h3>India is now building for the world.</h3>
+          <p>The last wave won on population scale and first-time digital adoption. I believe the next ₹1,000 crore companies will win on product, innovation and execution, which takes patient capital.</p></div>
+        <div class="grp">Why now</div>
+        <div class="fc"><h3>This is a good time to build.</h3>
+          <p>India's digital, payments and distribution rails are now mature, and AI has cut the cost to build, sell and serve. Small teams can now go global from day one.</p>
+          <p>I see it around me. A VIT classmate is building Inside FPV. My IIM Ahmedabad batchmates are building Preparoo and Gimi Michi, which reached ₹1.7 to 1.8 crore in monthly revenue within 19 months of launch.</p></div>
       </div>
     </div>
     <div class="pane" id="pane-ls" role="tabpanel">
       <div class="k" style="margin-top:18px">Why Lightspeed</div>
-      <h2>Three reasons I want to work with Lightspeed.</h2>
-      <div class="vcards three" tabindex="0" aria-label="Three reasons, scroll sideways on mobile">
-        <div class="vc"><div class="vc-th"><svg class="ic big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13"/><path d="M7 21v-7h10v7M7 10h10"/></svg></div><div class="n"><b>01</b><span>of 03</span></div><h3>Lightspeed backs founders early and stays with them to public scale.</h3><p>It writes first institutional cheques and stays through the hard middle, and that patience is what the next wave of Indian companies will need.</p></div>
-        <div class="vc"><div class="vc-th"><img src="img/thumb-satellite.webp" srcset="img/thumb-satellite-1x.webp 900w, img/thumb-satellite.webp 1800w" sizes="(max-width:700px) 80vw, 360px" alt="" loading="lazy" width="1800" height="1140"></div><div class="n"><b>02</b><span>of 03</span></div><h3>It has the range to back consumer brands and hard technology.</h3><p>The portfolio includes OYO, Udaan, ShareChat, Pocket FM, Pixxel and Sarvam AI. When it backed Pixxel at seed in April 2020, it did so on a memo that staged capital against milestones.</p></div>
-        <div class="vc"><div class="vc-th"><svg class="ic big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 12h7M9 16h5"/></svg></div><div class="n"><b>03</b><span>of 03</span></div><h3>I want to build my investing craft where India judgment meets a global platform.</h3><p>I agree with Dev Khare's The Other Frontier, Letter #2 (24 Dec 2026), that product calls in Bangalore for buyers in the US can cost an AI founder the company.</p></div>
+      <h2>Four reasons I want to work with Lightspeed.</h2>
+      <div class="vcards four" tabindex="0" aria-label="Four reasons, scroll sideways on mobile">
+        <div class="vc"><div class="vc-th"><svg class="ic big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13"/><path d="M7 21v-7h10v7M7 10h10"/></svg></div><div class="n"><b>01</b><span>of 04</span></div><h3>It invests early and stays in.</h3><p>It put the first institutional money into Sarvam AI in 2023, when the company was two founders and an idea, and invested again at Series A. That is the stage I want to work at.</p></div>
+        <div class="vc"><div class="vc-th"><img src="img/thumb-satellite.webp" srcset="img/thumb-satellite-1x.webp 900w, img/thumb-satellite.webp 1800w" sizes="(max-width:700px) 80vw, 360px" alt="" loading="lazy" width="1800" height="1140"></div><div class="n"><b>02</b><span>of 04</span></div><h3>Its memos show the homework.</h3><p>In April 2020, Pixxel had 12 people and one satellite still in testing. Lightspeed's seed memo looked at whether a market existed, then at how the company would gain value with its first satellite, first constellation and first million-dollar customer.</p><p>I like working this way too. Pixxel asked satellite data users if they would pay more for better data. I asked consumers a similar question for Albatross Energetics.</p></div>
+        <div class="vc"><div class="vc-th"><svg class="ic big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 12h7M9 16h5"/></svg></div><div class="n"><b>03</b><span>of 04</span></div><h3>It is putting more behind AI in India.</h3><p>Its next India fund is focused on early-stage AI, and it already backs Sarvam AI in models and Emergent in applications. I run my own AI agents and have taken voice bots live at a bank, so I would come in with hands-on experience.</p></div>
+        <div class="vc"><div class="vc-th"><svg class="ic big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13"/><path d="M7 21v-7h10v7M7 10h10"/></svg></div><div class="n"><b>04</b><span>of 04</span></div><h3>It combines India judgment with a global platform.</h3><p>In India it has backed OYO, Udaan, ShareChat and Pocket FM as well as Pixxel. Its global funds, which also back Anthropic and Databricks, invest in the India portfolio too.</p><p>That range suits me. My own work has covered financial services, pharma, energy and autos.</p></div>
       </div>
     </div>
   </section>
+  <section id="experience">
+    <div class="k">Experience</div>
+    
+    <div class="card snake-card" id="work" style="margin-top:22px">
+      <div class="snake-h"><span>Career path</span></div>
+      <p class="taphint"><span class="tapdot" aria-hidden="true"></span>Tap a stop to see what I did</p>
+      <div class="snake" id="snake"></div>
+      <ol class="snake-m" id="snakeM"></ol>
+      <div class="ndet" id="ndet" aria-live="polite"></div>
+    </div>
+  </section>
+
 </main>
 
 <footer>
@@ -635,31 +639,31 @@ footer a{color:#6B4E1E}
   function ico(p){return "<svg class='ic' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'>"+p+"</svg>";}
   var NODES=[
    {when:"2018 to 2022",short:"VIT Vellore",img:"img/panel-about.webp",name:"VIT Vellore",role:"B.Tech, Electrical Engineering",
-    claim:"Engineering taught me how technical products get built.",
-    figs:[["INR 2M","raised as finance lead for an international conference"]],
-    pts:[],groups:[{h:"Albatross Energetics",prjs:[{pts:["During COVID at VIT, I worked alongside Albatross Energetics, which VIT-TBI incubated.","It built thermal batteries for affordable cold storage for farmers.","I ran a consumer survey to find the price premium thermal batteries could command for keeping food deliveries warm."]}]},{h:"Campus",figs:true}]},
+    claim:"I learned problem solving and how the worlds of tech and management intersect.",
+    figs:[["₹20 lakh","raised as finance lead for an international conference"]],
+    pts:[],groups:[{h:"Albatross Energetics",prjs:[{pts:["I ran a consumer survey for Albatross Energetics, a VIT-TBI startup, to find the price premium thermal batteries could command for keeping food deliveries warm."]}]},{h:"Campus",figs:true}]},
    {when:"Aug to Dec 2020",short:"Songdew",img:"img/panel-about.webp",name:"Songdew",role:"Software Development Intern",
-    claim:"I learned software by building it with a team.",
+    claim:"I did a software development internship at Songdew from August to December 2020.",
     figs:[["4 months","writing code inside a software team during COVID"]],
     pts:[],groups:[{h:"Software development",figs:true}]},
    {when:"2022 to 2023",short:"ZS Associates",img:"img/panel-zs.webp",name:"ZS Associates",role:"Associate, Advanced Quantitative Methods",
-    claim:"At ZS Associates, I worked on quantitative commercial strategy for global pharma clients. I was one of 6 interns to get a pre-placement offer. I ranked in the top 1% and was fast-tracked to acting Associate Consultant.",
-    figs:[], pts:[],groups:[{h:"Client work",prjs:[{t:"Drug repositioning",pts:["Repositioning a $717M drug lifted its quarterly growth from about 3% to 12%."]},{t:"Go-to-market strategy",pts:["I found a go-to-market opportunity worth over $40M across the US, UK, France and Japan."]},{t:"Opportunity assessments",pts:["Opportunity assessments sized the market for a $950M pipeline drug, an osteoarthritis pipeline drug and an Alzheimer's diagnostic."]}]}]},
+    claim:"I ranked in the top 1% and was fast-tracked to acting Associate Consultant. I was one of six interns to receive a pre-placement offer.",
+    figs:[], pts:[],groups:[{h:"Growth strategy",prjs:[{t:"Drug repositioning",pts:["Repositioning a $717M drug lifted its quarterly growth from about 3% to 12%."]},{t:"Go-to-market",pts:["I found a go-to-market opportunity worth over $40M across the US, UK, France and Japan."]}]},{h:"Market sizing",prjs:[{t:"Opportunity assessments",pts:["Opportunity assessments sized the market for a $950M pipeline drug, an osteoarthritis pipeline drug and an Alzheimer's diagnostic."]}]}]},
    {when:"2023 to 2025",short:"IIM Ahmedabad",img:"img/panel-professional.webp",name:"IIM Ahmedabad",role:"MBA, Recruitment Secretary",
-    claim:"At IIM Ahmedabad, I led the Placement Committee, which the FT ranked 6th globally for career services in 2024, through one of the toughest hiring markets. I majored in strategy and went deep on the topics VCs use daily. I loved meeting startup founders and promoters and learning how they think about business.",groups:[{h:"Leadership",figs:true},{h:"Learning",chips:true},{h:"Projects",proj:true}],
+    claim:"I led placements through one of the toughest hiring markets. The FT ranked IIM Ahmedabad 6th globally for career services in 2024.",groups:[{h:"Leadership",figs:true},{h:"Learning",chips:true},{h:"Projects",proj:true}],
     chips:[["Startups and platforms",["Analysing Startups","Marketplaces and Platforms","Managing Cultural and Lifestyle Businesses"]],
            ["Deals and strategy",["Mergers, Acquisitions and Corporate Restructuring","Management of Strategic Alliances","Negotiation Strategy","Elephants &amp; Cheetahs: Operations Strategy"]],
            ["Games and incentives",["Game Theory and Applications","Partnerships and Coalitions: Cooperative Game Theory","Public Policy"]],
            ["Markets and people",["Global Finance and Trade","People Analytics","Leadership Skills"]]],
-    proj:"With Prof. Amit Karna and Prof. Vishy Pingali, I worked on repositioning one of the oldest professional member associations in India.",
-    figs:[["10 years","highest margin in a Recruitment Secretary election in 10 years"],["21","members on the team I led, with over 50 new firms brought in"]],
+    proj:"I worked with Prof. Amit Karna and Prof. Vishy Pingali to reposition one of India's oldest professional associations.",
+    figs:[["10 years","highest margin in a Recruitment Secretary election in 10 years"],["21","members on the team I led, which brought in over 50 new firms"]],
     pts:[]},
    {when:"Summer 2024",short:"Kearney",img:"img/panel-professional.webp",name:"Kearney",role:"Summer Consultant (internship), Apr to Jun 2024, ATI and FIG practices",
     claim:"I kept advising Kearney on forecasting and modelling methodologies even after the internship ended.",
-    pts:[],groups:[{h:"Client work",prjs:[{t:"Automotive sales forecast",pts:["I independently developed the methodology and forecast Indian automotive sales across all OEM categories and sub-classes."]},{t:"Private equity diligence",pts:["For a private equity player with over $400B AUM, I did commercial due diligence on its entry into India's auto component market."]},{t:"Insurance roadmap",pts:["Working with India's largest insurance company, I built a disinvestment, acquisition and turnaround roadmap for the subsidiary business lines."]}]}],
+    pts:[],groups:[{h:"Client work",prjs:[{t:"Automotive sales forecast",pts:["I independently built the methodology and forecast Indian automotive sales across all OEM categories."]},{t:"Private equity diligence",pts:["For a private equity player with over $400B AUM, I ran commercial diligence on its entry into Indian auto components."]},{t:"Insurance roadmap",pts:["I built a divestment, acquisition and turnaround roadmap for the subsidiaries of India's largest insurer."]}]}],
     links:[["https://www.autocarpro.in/news/electric-vehicles-set-to-capture-30-of-indias-two-wheeler-market-by-2030-128604","Read Autocar Professional's coverage of Kearney's two-wheeler report"],["https://www.linkedin.com/company/2196/","Kearney on LinkedIn"]]},
    {when:"2025 to present",short:"McKinsey & Co.",img:"img/panel-aiwork.webp",name:"McKinsey & Co.",role:"Associate, Mumbai",
-    claim:"I was rated Distinctive (5/5), among the top about 5% of my cohort, for consistent feedback across financial services, pharma and energy.",
+    claim:"I was rated Distinctive (5/5), roughly the top 5% of my cohort, across financial services, pharma and energy.",
     sectors:true}
   ];
   function snakeSVG(){
@@ -674,7 +678,7 @@ footer a{color:#6B4E1E}
     }
     return o+"</svg>";
   }
-  var SECS="<div class='secs'><div class='sec'><div class='sec-h'>Financial services</div><div class='prj'><div class='prj-t'>Cross-sell at a leading Indian bank</div><ul><li>I led the AI-led re-imagination of cross-sell.</li></ul></div><div class='prj'><div class='prj-t'>Board strategy for a global infrastructure investor</div><ul><li>A board strategy document set out the India investment opportunity for a global infrastructure investor with $80B AUM.</li></ul></div><div class='prj'><div class='prj-t'>M&amp;A diligence for a global institution</div><ul><li>I ran mergers and acquisitions diligence and built a value-creation plan for a global institution with over $180B AUM.</li></ul></div></div><div class='sec'><div class='sec-h'>Pharma</div><div class='prj'><div class='prj-t'>Digital health arm of a leading Indian pharma company</div><ul><li>I helped scale India's largest digital-led therapy adherence programme to over 4.5M users, driving about 3 times the revenue.</li><li>On my first McKinsey project, with the same digital health arm, I drove growth, monetisation and partnerships for its app.</li></ul></div></div><div class='sec'><div class='sec-h'>Energy</div><div class='prj'><div class='prj-t'>Public-sector power distributor</div><ul><li>A gap diagnostic for a public-sector DISCOM, ahead of its IPO, focused on reducing losses from outages and on a state-wide technology modernisation pilot.</li></ul></div></div></div>";
+  var SECS="<div class='secs'><div class='sec'><div class='sec-h'>Financial services</div><div class='prj'><div class='prj-t'>AI voice bots, leading Indian bank</div><ul><li>I owned the scale-up from end to end and took the bots to production.</li><li>The bank's first multi-product bot reached about 1 crore customers.</li></ul></div><div class='prj'><div class='prj-t'>AI-led cross-sell, leading Indian bank</div><ul><li>I led the redesign around AI agents, after mapping the process with over 50 stakeholders across over 8 business units.</li></ul></div></div><div class='sec'><div class='sec-h'>Investing and M&amp;A</div><div class='prj'><div class='prj-t'>Board strategy, global infrastructure investor ($80B AUM)</div><ul><li>I set out the India investment opportunity.</li></ul></div><div class='prj'><div class='prj-t'>M&amp;A diligence, global institution ($180B+ AUM)</div><ul><li>I ran diligence and built the value-creation plan.</li></ul></div></div><div class='sec'><div class='sec-h'>Pharma and digital health</div><div class='prj'><div class='prj-t'>Therapy adherence, leading Indian pharma company</div><ul><li>I helped scale India's largest digital therapy adherence programme to over 4.5M users and roughly tripled its revenue.</li></ul></div><div class='prj'><div class='prj-t'>Health app, same company</div><ul><li>I drove growth, monetisation and partnerships for its app.</li></ul></div></div><div class='sec'><div class='sec-h'>Energy</div><div class='prj'><div class='prj-t'>Public-sector power distributor</div><ul><li>I ran a pre-IPO diagnostic on outage losses and a state-wide technology pilot.</li></ul></div></div><div class='sec'><div class='sec-h'>Internal AI</div><div class='prj'><div class='prj-t'>Strategy and diligence workflow</div><ul><li>I built it on Claude for live work, with a knowledge base, live connectors and a self-updating expert tracker.</li><li>A person approves anything sent out.</li></ul></div></div></div>";
   function nodeDetail(i){var n=NODES[i];var h="<div class='nd-top'>"+(n.img?"<div class='nd-img'><img src='"+n.img+"'"+(function(k){var b=k.replace(/\.webp$/,'');var hw={"img/panel-about": [990, 1980], "img/panel-professional": [990, 1980], "img/panel-aiwork": [990, 1980], "img/panel-design": [990, 1980], "img/panel-zs": [1200, 2400], "img/panel-snake": [1026, 2052], "img/panel-demo": [960, 1920], "img/panel-writing": [1200, 2400]}[b];return hw?" srcset='"+b+"-1x.webp "+hw[0]+"w, "+k+" "+hw[1]+"w' sizes='(max-width:700px) calc(100vw - 64px), 520px'":"";})(n.img)+" alt='' loading='lazy' decoding='async'></div>":"")+"<div class='nd-hd'><div class='when'>"+ico(ICONS[i])+"Step "+(i+1)+" of 6, "+n.when+"</div><h4>"+n.name+"</h4><div class='rl'>"+n.role+"</div>"+(n.claim?"<p class='claim'>"+n.claim+"</p>":"")+"</div></div>";
     if(n.sectors){h+=SECS;}
     var chipsH=n.chips?"<div class='themes'>"+n.chips.map(function(c){return "<div class='theme'><div class='th'>"+c[0]+"</div><div class='chips'>"+c[1].map(function(x){return "<span>"+x+"</span>";}).join("")+"</div></div>";}).join("")+"</div>":"";
