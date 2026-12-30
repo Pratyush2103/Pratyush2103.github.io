@@ -398,7 +398,7 @@ function orgChart(){return "<div class='arch'><div class='bx me'><span class='rk
 function flow(steps){return "<div class='flow'>"+steps.map(function(s,i){return "<div class='st'><span>0"+(i+1)+"</span><b>"+s[0]+"</b><i>"+s[1]+"</i></div>";}).join("")+"</div>";}
 var IMG={};var D={
 profile:{name:"About",kick:"District 1",color:"#E0B872",tabs:[
- {id:"about",name:"Who I am",html:function(){return "<p class='gov'>I solve problems at McKinsey and build AI systems on the side. I work from first principles to understand how markets and systems behave. MBA, IIM Ahmedabad. BTech, VIT Vellore.</p><div class='lks'>"+lk(L.li,"LinkedIn")+lk(L.ss,"Substack")+"</div>";}},
+ {id:"about",name:"Who I am",html:function(){return "<p class='gov'>I solve problems at McKinsey and build AI systems on the side. I work from first principles to understand how markets and systems behave.</p><div class='lks'>"+lk(L.li,"LinkedIn")+lk(L.ss,"Substack")+"</div>";}},
  {id:"path",name:"Career path",html:function(){return "<p class='taphint'><span class='tapdot' aria-hidden='true'></span>Tap a stop to see what I did</p><div class='snake'>"+snakeSVG()+"</div><div id='ndet'></div>";}}
 ]},
 professional:{name:"Professional",kick:"District 2",color:"#4FAE84",tabs:[
