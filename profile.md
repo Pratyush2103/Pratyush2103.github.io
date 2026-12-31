@@ -46,7 +46,7 @@ Strategy and diligence workflow. I built it on Claude for live work, with a know
 Personal AI projects
 
 Fully Multi-Agentic Personal Office
-One Executive Assistant manages my personal office teams: Job Search, Writing Room, Newsroom, Travel and Cleaners. The Cleaners look after X, my inbox and Drive.
+One Executive Assistant manages my personal office teams: Job Search, Writing Room, Newsroom, Travel, Money and Cleaners. The Cleaners look after X, my inbox and Drive. My agents also track my money, including credit card payments, bank and broker messages, insurance payments and similar alerts.
 I set direction and make the final calls. One manager agent routes every job. Nothing is sent, posted, booked or deleted without my approval.
 All agents check one shared rulebook before asking me anything. Decisions that need my approval reach me together, once a day.
 I built an MCP server that gives Claude, Grok, Muse and ChatGPT the same notes, tasks, files and facts.
