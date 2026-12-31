@@ -66,7 +66,7 @@ Demo
 A 2-minute demo of my personal office. One manager agent routes the work, and nothing goes out without my approval.
 https://pratyush2103.github.io/demo.html
 
-Why Early Stage
+Why Early-Stage Investing
 I work best when there is no established way to solve a problem.
 Through VIT's incubator, I helped a startup developing thermal batteries. Its product did not fit into any existing category. I helped the team find out how much people would be willing to pay.
 At McKinsey, I worked on AI projects for a major Indian bank. On those projects, too, we had no earlier example to follow.
