@@ -12,7 +12,7 @@ I ran a consumer survey for Albatross Energetics, a VIT-TBI startup, to find the
 ₹20 lakh raised as finance lead for an international conference.
 
 Songdew, August to December 2020. Software Development Intern.
-I did a software development internship at Songdew from August to December 2020.
+Songdew is India's largest music licensing platform and paid indie TV channel. Writing code there for four months during COVID taught me that my interest lay at the intersection of business and technology, not just in writing code.
 
 ZS Associates, 2022 to 2023. Associate, Advanced Quantitative Methods.
 I ranked in the top 1% and was fast-tracked to acting Associate Consultant. I was one of six interns to receive a pre-placement offer.
