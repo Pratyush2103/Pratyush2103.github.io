@@ -67,11 +67,26 @@ A 2-minute demo of my personal office. One manager agent routes the work, and no
 https://pratyush2103.github.io/demo.html
 
 Why Early-Stage Investing
-I work best when there is no established way to solve a problem.
-Through VIT's incubator, I helped a startup developing thermal batteries. Its product did not fit into any existing category. I helped the team find out how much people would be willing to pay.
-At McKinsey, I worked on AI projects for a major Indian bank. On those projects, too, we had no earlier example to follow.
-Investing in young companies would let me work on questions like these every day. Their founders are shaping new fields and starting the trends others may follow. At that stage, an investor who thinks from first principles, executes with rigour and loves building can be genuinely useful.
-A seed or Series A company rarely has much data, so an investor has to know the founder, the customer and the market well.
+Why early stage, and why me
+Early stage is where judgment matters most. India is at the moment to use it, and the way I work is built for it.
+
+Why early stage
+I want to be in the room while the big decisions are still open.
+- More judgment, less data. A seed company has a founder, a hunch and maybe a spreadsheet. You have to know the person, the customer and the market cold. That is the work I want to do full time.
+- The earliest calls matter most. Market, product, pricing, first hires: they get set in the first two years. I have spent years helping large incumbents fix what is already built. I want to help shape what comes next.
+
+Why India, why now
+India's next winners will be built, not just scaled.
+- What wins next. The last wave won on population and first-time digital users. The next ₹1,000 crore companies will win on product, innovation and execution. That takes time, and patient capital.
+- What changed. The digital, payments and distribution rails are in place, and AI has cut the cost to build, sell and serve. A small team can go global from day one.
+- It is already happening around me. A VIT classmate is building Inside FPV. My IIM Ahmedabad batchmates are building Preparoo and Gimi Michi, which hit ₹1.7 to 1.8 crore in monthly revenue within 19 months.
+
+Why me
+Four habits I'd bring to the job.
+- I test ideas against how markets really work. That separates open white space from markets a newcomer cannot win.
+- I go to the ground before the spreadsheet. Talk to users first, then check the numbers: market structure, then unit economics. I've done this in commercial and M&A diligence at McKinsey and Kearney, and once by asking consumers what they'd pay to keep their food warm.
+- I back people who move without being asked. I bring a founder network across VIT-TBI, VIT, IIM Ahmedabad and McKinsey, and have helped two startups raise money, including a space tech firm that raised $4M after my introductions.
+- I build, so I know what's real. From voice bots taken live at a bank to the 22 agents running my personal office, building shows me where a product creates lasting value, and how fast good technical founders ship.
 
 Why Lightspeed
 India needs patient capital, conviction to bet on categories early, a global platform for its founders, and investors who work alongside them. Lightspeed brings all four, and each is work I want to do.
