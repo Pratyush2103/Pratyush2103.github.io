@@ -74,7 +74,7 @@ Investing in young companies would let me work on questions like these every day
 A seed or Series A company rarely has much data, so an investor has to know the founder, the customer and the market well.
 
 Why Lightspeed
-Four reasons I want to work with Lightspeed. It invests early and stays in. Its memos show the homework. It is putting more behind AI in India. It combines India judgment with a global platform.
+India needs patient capital, conviction to bet on categories early, a global platform for its founders, and investors who work alongside them. Lightspeed brings all four, and each is work I want to do.
 
 Writing
 The Insect Economy: https://pratyushadhikary.substack.com/p/the-insect-economy-natural-selection
