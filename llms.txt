@@ -8,7 +8,7 @@ Pratyush Adhikary is an Associate at McKinsey & Company in Mumbai. He studied at
 
 - [Profile](https://pratyush2103.github.io/): career path, personal AI projects, writing, and why early-stage investing.
 - [Explore](https://pratyush2103.github.io/world.html): the same profile as an interactive map. The text version is in the page HTML.
-- [Demo](https://pratyush2103.github.io/demo.html): a 2-minute demo of the 22 AI agents he runs, with a transcript on the page.
+- [Demo](https://pratyush2103.github.io/demo.html): a 2-minute demo of his Fully Multi-Agentic Personal Office, with a transcript on the page.
 - [Build note](https://pratyush2103.github.io/build-note.pdf): notes on how the agent system is built.
 - [Plain profile](https://pratyush2103.github.io/profile.txt): a plain-text summary.
 
