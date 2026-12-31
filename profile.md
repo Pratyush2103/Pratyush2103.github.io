@@ -15,7 +15,7 @@ Songdew, August to December 2020. Software Development Intern.
 Songdew is India's largest music licensing platform and paid indie TV channel. Writing code there for four months during COVID taught me that my interest lay at the intersection of business and technology, not just in writing code.
 
 ZS Associates, 2022 to 2023. Associate, Advanced Quantitative Methods.
-I ranked in the top 1% and was fast-tracked to acting Associate Consultant. I was one of six interns to receive a pre-placement offer.
+I joined ZS’ Advanced Quantitative Methods Team as an intern and then received a PPO. I then ranked in the top 1% of Associates and was fast-tracked to acting Associate Consultant.
 Recommended a repositioning strategy that raised a $717M drug's quarter-on-quarter revenue growth from about 3% to 12%.
 Shaped the go-to-market strategy and identified a $40M+ opportunity across the US, UK, France and Japan.
 Recommended the go-to-market strategy for a $950M pipeline drug.
