@@ -92,6 +92,8 @@ Why Lightspeed
 India needs patient capital, conviction to bet on categories early, a global platform for its founders, and investors who work alongside them. Lightspeed brings all four, and each is work I want to do.
 
 Writing
+Why I'm Skeptical of AI in Enterprises: https://pratyushadhikary.substack.com/p/why-im-skeptical-of-ai-in-enterprises
+Why I'm Skeptical of AI in Enterprises (LinkedIn carousel): https://www.linkedin.com/feed/update/urn:li:ugcPost:7545114231449403392/
 The Insect Economy: https://pratyushadhikary.substack.com/p/the-insect-economy-natural-selection
 Bad Equilibrium: https://pratyushadhikary.substack.com/p/bad-equilibrium-why-kamra-and-kangana
 
